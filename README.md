@@ -17,7 +17,7 @@ A curated list of awesome things related to [RICOH THETA](https://www.ricoh360.c
 ## :link: THETA API
 
 * [RICOH360 Docs for Developers](https://docs.ricoh360.com/)
-* [theta-api-specs](https://github.com/ricohapi/theta-api-specs) ⭐ 54 | 🐛 0 | 📅 2026-11-06 - RICOH THETA API specifications
+* [theta-api-specs](https://github.com/ricohapi/theta-api-specs) ⭐ 54 | 🐛 0 | 📅 2026-11-30 - RICOH THETA API specifications
 
 ## :iphone: THETA Mobile SDK and Library
 
@@ -29,11 +29,11 @@ A curated list of awesome things related to [RICOH THETA](https://www.ricoh360.c
 
 ## :electric\_plug: THETA Plugin
 
-* [theta-plugin-sdk](https://github.com/ricohapi/theta-plugin-sdk) ⭐ 58 | 🐛 0 | 🌐 Java | 📅 2025-06-08 - Sample project
+* [theta-plugin-sdk](https://github.com/ricohapi/theta-plugin-sdk) ⭐ 58 | 🐛 0 | 🌐 Java | 📅 2026-12-01 - Sample project
 * [theta-wireless-live-streaming-plugin](https://github.com/ricohapi/theta-wireless-live-streaming-plugin) ⚠️ Archived - Wireless live streaming plugin
 * [theta-automatic-face-blur-plugin](https://github.com/ricohapi/theta-automatic-face-blur-plugin) ⚠️ Archived - Automatic face blur plugin
 * [theta-plugin-camera-api-sample-x](https://github.com/ricohapi/theta-plugin-camera-api-sample-x) ⭐ 11 | 🐛 0 | 🌐 Kotlin | 📅 2025-09-08 - Sample project of Camera API usage for RICOH THETA X
-* [theta-plugin-library](https://github.com/ricohapi/theta-plugin-library) ⭐ 10 | 🐛 0 | 🌐 Java | 📅 2025-09-08 - Library including THETA specified methods and APIs
+* [theta-plugin-library](https://github.com/ricohapi/theta-plugin-library) ⭐ 10 | 🐛 0 | 🌐 Java | 📅 2026-12-01 - Library including THETA specified methods and APIs
 * [theta-plugin-camera-api-sample](https://github.com/ricohapi/theta-plugin-camera-api-sample) ⭐ 4 | 🐛 0 | 🌐 Java | 📅 2025-09-09 - Sample project of Camera API usage
 * [theta-cloud-upload-v2-plugin](https://github.com/ricohapi/theta-cloud-upload-v2-plugin) ⚠️ Archived - File cloud upload V2 plugin
 * [theta-vr-media-connection-plugin](https://github.com/ricohapi/theta-vr-media-connection-plugin) ⚠️ Archived - VR media connection plugin
@@ -56,4 +56,4 @@ Contributions are always welcome! Please read the [contribution guidelines](cont
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
